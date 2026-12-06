@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build & cache outputs
+client/dist/
+server/dist/
+.vite/
+coverage/
+
+# Environment & secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*secret*
+*credentials*.json
+
+# Local runtime persistence & logs
+server/data/*.json
+*.log
+
+# Python virtual environments, raw downloads & caches
+ml/.venv/
+ml/__pycache__/
+**/__pycache__/
+*.pyc
+ml/data/raw/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
